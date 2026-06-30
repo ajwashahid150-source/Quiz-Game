@@ -1,0 +1,69 @@
+What does CPU stand for?
+A) Central Processing Unit
+B) Computer Personal Unit
+C) Central Processor Unit
+D) Computer Processing Unit
+A
+
+Which language is known as the mother of all programming languages?
+A) C
+B) Java
+C) Python
+D) Assembly
+A
+
+What does RAM stand for?
+A) Random Access Memory
+B) Read Access Memory
+C) Random Available Memory
+D) Read Available Memory
+A
+
+Which company developed Windows OS?
+A) Apple
+B) Microsoft
+C) Google
+D) IBM
+B
+
+What does HTML stand for?
+A) Hyper Text Markup Language
+B) High Text Machine Language
+C) Hyper Tabular Markup Language
+D) High Technology Markup Language
+A
+
+Which is not a programming language?
+A) Java
+B) HTML
+C) Python
+D) C++
+B
+
+What does URL stand for?
+A) Uniform Resource Locator
+B) Universal Resource Link
+C) Uniform Resource Link
+D) Universal Resource Locator
+A
+
+Which of these is a database language?
+A) SQL
+B) HTML
+C) CSS
+D) Java
+A
+
+What does AI stand for?
+A) Artificial Intelligence
+B) Automated Intelligence
+C) Artificial Information
+D) Automated Information
+A
+
+What is the binary equivalent of decimal 10?
+A) 1010
+B) 1001
+C) 1100
+D) 1110
+A
